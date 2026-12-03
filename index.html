@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Star Delta Conversion System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>⚡ STAR - DELTA CONVERSION</h1>
+    <p>Electrical Engineering Project</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#star">Star to Delta</a>
+        <a href="#delta">Delta to Star</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Star & Delta Conversion Calculator</h2>
+    <p>
+        Calculate electrical resistance easily using
+        Star to Delta and Delta to Star conversion.
+    </p>
+    <a href="#star" class="start-btn">Start Calculation</a>
+</section>
+
+<main class="container">
+
+    <section class="calculator" id="star">
+        <h2>⭐ Star to Delta (Y → Δ)</h2>
+
+        <div class="formula">
+            <b>Formula:</b><br>
+            RAB = (RA×RB + RB×RC + RC×RA) / RC<br>
+            RBC = (RA×RB + RB×RC + RC×RA) / RA<br>
+            RCA = (RA×RB + RB×RC + RC×RA) / RB
+        </div>
+
+        <label>RA (Ohms)</label>
+        <input type="number" id="ra" min="0" step="any"
+               placeholder="Enter RA">
+
+        <label>RB (Ohms)</label>
+        <input type="number" id="rb" min="0" step="any"
+               placeholder="Enter RB">
+
+        <label>RC (Ohms)</label>
+        <input type="number" id="rc" min="0" step="any"
+               placeholder="Enter RC">
+
+        <button onclick="starToDelta()">
+            Convert to Delta
+        </button>
+
+        <div class="result" id="starResult"></div>
+    </section>
+
+    <section class="calculator" id="delta">
+        <h2>⭐ Delta to Star (Δ → Y)</h2>
+
+        <div class="formula">
+            <b>Formula:</b><br>
+            RA = (RAB × RCA) / (RAB + RBC + RCA)<br>
+            RB = (RAB × RBC) / (RAB + RBC + RCA)<br>
+            RC = (RBC × RCA) / (RAB + RBC + RCA)
+        </div>
+
+        <label>RAB (Ohms)</label>
+        <input type="number" id="rab" min="0" step="any"
+               placeholder="Enter RAB">
+
+        <label>RBC (Ohms)</label>
+        <input type="number" id="rbc" min="0" step="any"
+               placeholder="Enter RBC">
+
+        <label>RCA (Ohms)</label>
+        <input type="number" id="rca" min="0" step="any"
+               placeholder="Enter RCA">
+
+        <button onclick="deltaToStar()">
+            Convert to Star
+        </button>
+
+        <div class="result" id="deltaResult"></div>
+    </section>
+
+    <button class="reset" onclick="resetAll()">
+        Reset All Values
+    </button>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>
+            This project is designed to calculate the equivalent
+            resistance of electrical networks using Star to Delta
+            and Delta to Star transformation techniques.
+        </p>
+        <p>
+            It helps electrical engineering students understand
+            network transformation and simplify circuit analysis.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Star-Delta Conversion System</p>
+    <p>Electrical Engineering Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

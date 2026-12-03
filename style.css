@@ -1,0 +1,194 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4ff;
+    color: #1e293b;
+}
+
+header {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+nav {
+    margin-top: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #2563eb, #102a56);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+.start-btn {
+    display: inline-block;
+    background: white;
+    color: #1d4ed8;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.calculator,
+.about {
+    background: white;
+    padding: 28px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #1d4ed8;
+    margin-bottom: 20px;
+}
+
+.formula {
+    background: #eff6ff;
+    padding: 15px;
+    border-left: 5px solid #2563eb;
+    border-radius: 7px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #3b82f6;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+.result {
+    display: none;
+    background: #dcfce7;
+    color: #166534;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.result.error {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.reset {
+    background: #64748b;
+    margin: 0 0 30px;
+}
+
+.reset:hover {
+    background: #475569;
+}
+
+.about p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .calculator {
+        padding: 20px;
+    }
+}
